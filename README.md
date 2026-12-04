@@ -7,6 +7,6 @@ Computer Science student at the University of Calgary who enjoys building practi
 - 🔐 Working on a **Home SOC Lab** with Wazuh to practice threat detection
 - 🌱 Currently learning **Go**
 
-Most of my unievrsity coursework lives in private GitLab repos (as required for academic integrity), so this profile shows my personal projects.
+Most of my university coursework lives in private GitLab repos (as required for academic integrity), so this profile shows my personal projects.
 
 📫 [LinkedIn](https://linkedin.com/in/sarthakthakral/)
